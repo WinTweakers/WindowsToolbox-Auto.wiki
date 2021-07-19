@@ -9,6 +9,6 @@ All functions are inabled by default so make sure to comment out the functions t
 
 # Running the script
 
-**Before** first boot, place *all* of the files from this repo (with your custom config) in "%WINDIR%\Setup\Scripts"
+**Before** first boot, place *all* of the files from this repo (with your custom config) in `%WINDIR%\Setup\Scripts`
 
-They Will Then Be Run At Setup!
+They Will Then Be Run During Setup!
